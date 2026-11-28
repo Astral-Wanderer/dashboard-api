@@ -56,7 +56,7 @@ psql -U postgres -d dashboard_db -f src/db/schema.sql
 7. Start the backend:
 
 ```bash
-node --env-file=.env -r ts-node/register src/server.ts
+npm run dev
 ```
 
 The GraphQL API runs at:
